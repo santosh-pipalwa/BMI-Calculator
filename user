@@ -1,0 +1,2 @@
+var name="santosh";
+console.log('My name is $(name)');
